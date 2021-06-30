@@ -16,10 +16,13 @@ h3 {
     font-style: italic;
     text-decoration: underline;
     font-weight: normal;
-
 }
 p,li {
     text-align: left;
-    
+}
+.astuce{
+    background-color:rgb(247, 198, 109);
+    font-style: italic;
+    color:gray;
 }
 
